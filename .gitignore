@@ -1,0 +1,37 @@
+.venv/
+.vscode/
+debug.log
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.Python
+
+# VS Code
+.vscode/
+
+# Distribution / packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+*.eggs
+
+# Local env
+.env
+.venv
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS
+.DS_Store
+
+# logs
+*.log
